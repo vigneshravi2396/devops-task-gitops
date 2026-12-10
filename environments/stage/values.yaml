@@ -6,5 +6,5 @@ image:
   tag: "v1"
 
 service:
-  type: NodePort
+  type: LoadBalancer
   port: 5000
