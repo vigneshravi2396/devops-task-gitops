@@ -1,7 +1,5 @@
 replicaCount: 3
 
-containerPort: 5000
-
 image:
   repository: vignesh195/devops-task-nginx
   pullPolicy: Always
