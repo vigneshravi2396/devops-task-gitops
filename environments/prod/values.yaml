@@ -10,3 +10,4 @@ image:
 service:
   type: LoadBalancer
   port: 5000
+  targetPort: 5006
