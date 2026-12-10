@@ -1,5 +1,7 @@
 replicaCount: 2
 
+containerPort: 5000
+
 image:
   repository: vignesh195/devops-task-nginx
   pullPolicy: Always
@@ -8,3 +10,4 @@ image:
 service:
   type: LoadBalancer
   port: 5005
+  targetPort: 5000
