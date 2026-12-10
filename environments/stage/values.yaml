@@ -5,7 +5,7 @@ containerPort: 5000
 image:
   repository: vignesh195/devops-task-nginx
   pullPolicy: Always
-  tag: "937737b8764476b3769c48664dbb91bd7ba3fa17"
+  tag: "a402829c92b63fdc14504a488be9e7af498137cc"
 
 service:
   type: LoadBalancer
